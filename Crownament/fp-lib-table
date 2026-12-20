@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "CoolHole") (type "KiCad") (uri "${KIPRJMOD}/CoolHole.pretty") (options "") (descr ""))
+)
