@@ -46,9 +46,9 @@ DigiKey number is in parentheses.
 
 ## Art
 <p align="center">
-  <img width="1000" height="1000" alt="Cronio" src="https://github.com/user-attachments/assets/59ac006a-50b0-4a5b-a484-6d7ef63ce025" />
+  <img width="45%" alt="Cronio" src="https://github.com/user-attachments/assets/59ac006a-50b0-4a5b-a484-6d7ef63ce025" />
 
-  <img width="1000" height="1000" alt="CronioSVG" src="https://github.com/user-attachments/assets/326a005e-3e6b-4049-bd67-a2fc995db9f7" />
+  <img width="45%" alt="CronioSVG" src="https://github.com/user-attachments/assets/326a005e-3e6b-4049-bd67-a2fc995db9f7" />
 </p>
 
 These, along with the banner, were pretty cool to make. I wasn't sure originally how to color, especially since I have to convert to black and white.
